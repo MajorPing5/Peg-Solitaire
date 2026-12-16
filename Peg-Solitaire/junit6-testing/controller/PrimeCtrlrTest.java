@@ -1,6 +1,3 @@
-/**
- * 
- */
 package controller;
 
 import static org.junit.jupiter.api.Assertions.*;
@@ -47,21 +44,4 @@ class PrimeCtrlrTest {
   void testOnClearButtonClick() {
     fail("Not yet implemented");
   }
-
-  /**
-   * Test method for {@link controller.PrimeCtrlr#onAutoPlayButtonClick()}.
-   */
-  @Test
-  void testOnAutoPlayButtonClick() {
-    fail("Not yet implemented");
-  }
-
-  /**
-   * Test method for {@link controller.PrimeCtrlr#onRecordGameButtonClick()}.
-   */
-  @Test
-  void testOnRecordGameButtonClick() {
-    fail("Not yet implemented");
-  }
-
 }
